@@ -1,0 +1,16 @@
+{
+  "name": "sahatyla-game",
+  "version": "1.0.0",
+  "description": "Саха тыла — образовательная веб-игра для изучения якутского языка (дети 4–7 лет) и серверная часть к ней",
+  "type": "module",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node --watch server/server.js",
+    "test": "node --test tests/logic.test.js tests/server.test.js",
+    "check-data": "node scripts/media.js check",
+    "sync-media": "node scripts/media.js sync"
+  }
+}

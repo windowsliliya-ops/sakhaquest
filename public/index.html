@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru" data-theme="light" data-reduce-motion="false">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FFF9EA">
+  <meta name="description" content="Саха тыла — игра для детей 4–7 лет: учим слова якутского языка на слух и по картинкам.">
+  <title>Саха тыла — учимся играя</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body data-screen="loading">
+  <div class="app" id="app">
+    <div class="ornament" aria-hidden="true"></div>
+
+    <header class="topbar" id="topbar" hidden>
+      <button class="btn-icon" id="btn-home" type="button" aria-label="Домой"></button>
+      <div class="topbar-title" id="topbar-title"></div>
+      <div class="stars-chip" id="stars-chip" role="status" aria-label="Собрано звёзд">
+        <span class="stars-ic" aria-hidden="true"></span><span class="stars-count">0</span>
+      </div>
+      <button class="btn-icon btn-pause" id="btn-pause" type="button" aria-label="Пауза"></button>
+    </header>
+
+    <main class="main" id="main">
+      <section class="screen" id="screen-start" aria-label="Старт" hidden></section>
+      <section class="screen" id="screen-themes" aria-label="Карта тем" hidden></section>
+      <section class="screen" id="screen-minigames" aria-label="Выбор игры" hidden></section>
+      <section class="screen" id="screen-game" aria-label="Игра" hidden></section>
+      <section class="screen" id="screen-result" aria-label="Награда" hidden></section>
+      <section class="screen" id="screen-album" aria-label="Альбом" hidden></section>
+      <section class="screen" id="screen-break" aria-label="Перерыв" hidden></section>
+      <section class="screen" id="screen-adults" aria-label="Для взрослых" hidden></section>
+      <section class="screen is-loading" id="screen-loading" aria-live="polite">
+        <p class="sub" id="loading-text">Загрузка…</p>
+      </section>
+    </main>
+
+    <div class="overlay" id="pause" role="dialog" aria-modal="true" aria-labelledby="pause-title" hidden>
+      <div class="overlay-card">
+        <h2 id="pause-title">Пауза</h2>
+        <button class="btn btn-primary btn-xl" id="btn-resume" type="button"></button>
+        <button class="btn btn-secondary" id="btn-pause-home" type="button"></button>
+      </div>
+    </div>
+
+    <div class="overlay" id="confirm" role="alertdialog" aria-modal="true" aria-labelledby="confirm-text" hidden>
+      <div class="overlay-card">
+        <p id="confirm-text"></p>
+        <button class="btn btn-danger" id="confirm-ok" type="button"></button>
+        <button class="btn btn-secondary" id="confirm-cancel" type="button"></button>
+      </div>
+    </div>
+  </div>
+  <noscript><p style="padding:24px;font:20px sans-serif">Для игры нужен включённый JavaScript.</p></noscript>
+</body>
+</html>
