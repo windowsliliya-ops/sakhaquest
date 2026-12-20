@@ -41,7 +41,7 @@
   {"id":"animals_yt","theme":"animals","sah":"ыт","ru":"собака","emoji":"🐕","verified":false,"audio":["assets/audio/words/animals/animals_dog.mp3"],"image":"assets/img/animals_yt.png"},
   {"id":"animals_ynah","theme":"animals","sah":"ынах","ru":"корова","emoji":"🐄","verified":false,"audio":["assets/audio/words/animals/animals_cow.mp3"],"image":"assets/img/animals_ynah.png"},
   {"id":"animals_boro","theme":"animals","sah":"бөрө","ru":"волк","emoji":"🐺","verified":false,"audio":["assets/audio/words/animals/animals_wolf.mp3"],"image":"assets/img/animals_boro.png"},
-  {"id":"animals_chychaah","theme":"animals","sah":"чыычаах","ru":"птичка","emoji":"🐦","verified":false,"audio":["assets/audio/words/animals/animals_birds.mp3"],"image":"assets/img/animals_chychaah.png"},
+  {"id":"animals_chychaah","theme":"animals","sah":"чыычаах","ru":"птичка","emoji":"🐦","verified":false,"audio":["assets/audio/words/animals/animals_bird.mp3"],"image":"assets/img/animals_chychaah.png"},
   {"id":"animals_taba","theme":"animals","sah":"таба","ru":"олень","emoji":"🦌","verified":false,"audio":["assets/audio/words/animals/animals_deer.mp3"],"image":"assets/img/animals_taba.png"},
   {"id":"animals_kuoska","theme":"animals","sah":"куоска","ru":"кошка","emoji":"🐈","verified":false,"audio":["assets/audio/words/animals/animals_cat.mp3"],"image":"assets/img/animals_kuoska.png"},
   {"id":"animals_owl","theme":"animals","sah":"мэкчиргэ","ru":"сова","emoji":"🦉","verified":false,"audio":["assets/audio/words/animals/animals_owl.mp3"],"image":"assets/img/animals_owl.png"},
@@ -63,7 +63,7 @@
   {"id":"nature_uu","theme":"nature","sah":"уу","ru":"вода","emoji":"💧","verified":false,"audio":["assets/audio/words/nature/nature_water.mp3"],"image":"assets/img/nature_uu.png"},
   {"id":"nature_haar","theme":"nature","sah":"хаар","ru":"снег","emoji":"❄️","verified":false,"audio":["assets/audio/words/nature/nature_snow.mp3"],"image":"assets/img/nature_haar.png"},
   {"id":"nature_hallaan","theme":"nature","sah":"халлаан","ru":"небо","emoji":"☁️","verified":false,"audio":["assets/audio/words/nature/nature_sky.mp3"],"image":"assets/img/nature_hallaan.png"},
-  {"id":"nature_haya","theme":"nature","sah":"хайа","ru":"гора","emoji":"⛰️","verified":false,"audio":["assets/audio/words/nature/nature_moontains.mp3"],"image":"assets/img/nature_haya.png"},
+  {"id":"nature_haya","theme":"nature","sah":"хайа","ru":"гора","emoji":"⛰️","verified":false,"audio":["assets/audio/words/nature/nature_mountains.mp3"],"image":"assets/img/nature_haya.png"},
   {"id":"nature_orus","theme":"nature","sah":"өрүс","ru":"река","emoji":"🏞️","verified":false,"audio":["assets/audio/words/nature/nature_lake.mp3"],"image":"assets/img/nature_orus.png"},
   {"id":"nature_tyal","theme":"nature","sah":"тыал","ru":"ветер","emoji":"💨","verified":false,"audio":["assets/audio/words/nature/nature_wind.mp3"],"image":"assets/img/nature_tyal.png"},
 
