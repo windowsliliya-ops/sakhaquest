@@ -2,12 +2,12 @@
  "meta": {"title":"Саха тыла","version":"1.0.0","note":"Стартовый словник. Все записи имеют verified:false — перед показом детям слова, орфографию и озвучку должен утвердить лингвист, носитель якутского языка (ТЗ, разд. 11.7, приложение Б)."},
  "params": {"roundSize":5,"findOptionsMin":3,"findOptionsMax":4,"maxPairs":5,"learnThreshold":2,"sessionMinutesDefault":10,"sessionMinutesAlt":15,"holdMs":3000,"breakSeconds":15},
  "themes": [
-  {"id":"colors","ru":"Цвета","sah":null,"icon":"🎨","color":"#F2B8A6","audio":[]},
-  {"id":"numbers","ru":"Числа 1⁠–⁠10","sah":null,"icon":"🔢","color":"#9FD3C7","audio":[]},
-  {"id":"animals","ru":"Животные","sah":null,"icon":"🐻","color":"#E8A66B","audio":[]},
-  {"id":"family","ru":"Семья","sah":null,"icon":"👪","color":"#F6D77A","audio":[]},
-  {"id":"nature","ru":"Природа","sah":null,"icon":"🌲","color":"#A9D4E8","audio":[]},
-  {"id":"food","ru":"Еда","sah":null,"icon":"🍞","color":"#C9DDA0","audio":[]}
+  {"id":"colors","ru":"Цвета","sah":null,"icon":"🎨","color":"#F2B8A6","audio":["assets/audio/words/topics/topic_colors.mp3"]},
+  {"id":"numbers","ru":"Числа 1⁠–⁠10","sah":null,"icon":"🔢","color":"#9FD3C7","audio":["assets/audio/words/topics/topic_numbers_1_to_10.mp3"]},
+  {"id":"animals","ru":"Животные","sah":null,"icon":"🐻","color":"#E8A66B","audio":["assets/audio/words/topics/topic_animals.mp3"]},
+  {"id":"family","ru":"Семья","sah":null,"icon":"👪","color":"#F6D77A","audio":["assets/audio/words/topics/topic_family.mp3"]},
+  {"id":"nature","ru":"Природа","sah":null,"icon":"🌲","color":"#A9D4E8","audio":["assets/audio/words/topics/topic_nature.mp3"]},
+  {"id":"food","ru":"Еда","sah":null,"icon":"🍞","color":"#C9DDA0","audio":["assets/audio/words/topics/topic_food.mp3"]}
  ],
  "ui": {"welcome":[],"praise":[],"hint":[],"explain":{"listen":[],"find":[],"pair":[]}},
  "words": [
