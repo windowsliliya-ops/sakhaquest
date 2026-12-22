@@ -58,7 +58,7 @@ async function main() {
   } catch (e) {
     console.error('[data] не удалось загрузить словник:', e.message);
     $('#loading-text').textContent =
-      'Не удалось загрузить игру. Откройте её через сервер (npm start → http://localhost:3000), а не двойным щелчком по файлу.';
+      'Не удалось загрузить игру. Попробуйте еще раз чуть позже.';
     return;
   }
   ensureClientId();
